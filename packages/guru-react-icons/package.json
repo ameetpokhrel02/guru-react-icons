@@ -1,0 +1,57 @@
+{
+  "name": "guru-react-icons",
+  "version": "1.0.0",
+  "description": "A production-ready React icon library featuring a cartoon guru.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "generate-icons": "tsx scripts/build-icons.ts",
+    "prepare": "pnpm build",
+    "clean": "rimraf dist src/components/icons src/index.ts"
+  },
+  "keywords": [
+    "react",
+    "icons",
+    "guru",
+    "svg",
+    "components"
+  ],
+  "author": "Amit <amit@example.com>",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ameetpokhrel02/guru-react-icons"
+  },
+  "packageManager": "pnpm@10.14.0",
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@svgr/core": "^8.1.0",
+    "@svgr/plugin-jsx": "^8.1.0",
+    "@svgr/plugin-svgo": "^8.1.0",
+    "@types/node": "^22.13.9",
+    "@types/react": "^19.2.14",
+    "rimraf": "^6.0.1",
+    "tsup": "^8.5.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.9.3"
+  }
+}
