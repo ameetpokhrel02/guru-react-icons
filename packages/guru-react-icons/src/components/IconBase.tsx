@@ -7,14 +7,14 @@ interface IconBaseProps extends IconProps {
 }
 
 export const IconBase = forwardRef<SVGSVGElement, IconBaseProps>(
-  ({ color = 'currentColor', size = 24, strokeWidth = 2, children, name, ...props }, ref) => {
+  ({ color = 'currentColor', size = 24, strokeWidth = 2, viewBox = '0 0 24 24', children, name, ...props }, ref) => {
     return (
       <svg
         ref={ref}
         xmlns="http://www.w3.org/2000/svg"
         width={size}
         height={size}
-        viewBox="0 0 24 24"
+        viewBox={viewBox}
         fill="none"
         stroke={color}
         strokeWidth={strokeWidth}

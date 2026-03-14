@@ -3,9 +3,9 @@ import { IconBase } from '../IconBase';
 import { IconProps } from '../../types';
 
 export const GuruDetailed = forwardRef<SVGSVGElement, IconProps>((props, ref) => (
-  <IconBase ref={ref} name="guru-detailed" {...props}>
+  <IconBase ref={ref} name="guru-detailed" viewBox="0 0 600.000000 600.000000" {...props}>
     <g transform="translate(0.000000,600.000000) scale(0.100000,-0.100000)"
-fill="#000000" stroke="none">
+fill="currentColor" stroke="none">
 <path d="M3021 5921 c-14 -4 -26 -12 -29 -19 -5 -16 8 -15 50 2 21 9 40 11 48
 6 8 -5 18 -6 22 -4 4 3 8 -1 8 -8 0 -9 2 -10 8 -1 10 16 48 21 45 6 -3 -15 14
 -18 19 -3 2 5 13 1 24 -8 l21 -17 -23 -155 c-12 -85 -25 -195 -28 -245 l-5

@@ -2,7 +2,7 @@
 
 A production-ready React icon library featuring a cartoon guru character. Inspired by Lucide React, built for performance and developer experience.
 
-![Guru Banner](https://raw.githubusercontent.com/lucide-react/lucide/main/icons/sun.svg) <!-- Placeholder for a real banner if you have one -->
+![Guru Banner](https://raw.githubusercontent.com/ameetpokhrel02/guru-react-icons/main/packages/guru-react-icons/src/icons/guru-master.svg)
 
 ## Features
 
@@ -41,11 +41,11 @@ function App() {
 
 | Icon | Name | Import |
 | :--- | :--- | :--- |
-| 🧘 | GuruMeditate | `import { GuruMeditate } from 'guru-react-icons'` |
-| 👨‍🏫 | GuruTeach | `import { GuruTeach } from 'guru-react-icons'` |
-| 🧐 | GuruThink | `import { GuruThink } from 'guru-react-icons'` |
-| 😴 | GuruSleep | `import { GuruSleep } from 'guru-react-icons'` |
-| 🎉 | GuruCelebrate | `import { GuruCelebrate } from 'guru-react-icons'` |
+| Icon | Name | Import |
+| :--- | :--- | :--- |
+| ![Simple](https://raw.githubusercontent.com/ameetpokhrel02/guru-react-icons/main/packages/guru-react-icons/src/icons/guru-simple.svg) | GuruSimple | \`import { GuruSimple } from '@amyths/guru-react-icons'\` |
+| ![Detailed](https://raw.githubusercontent.com/ameetpokhrel02/guru-react-icons/main/packages/guru-react-icons/src/icons/guru-detailed.svg) | GuruDetailed | \`import { GuruDetailed } from '@amyths/guru-react-icons'\` |
+| ![Master](https://raw.githubusercontent.com/ameetpokhrel02/guru-react-icons/main/packages/guru-react-icons/src/icons/guru-master.svg) | GuruMaster | \`import { GuruMaster } from '@amyths/guru-react-icons'\` |
 
 ## Development
 

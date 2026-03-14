@@ -14,7 +14,7 @@ importers:
 
   apps/guru-icons-site:
     dependencies:
-      guru-react-icons:
+      '@amyths/guru-react-icons':
         specifier: workspace:*
         version: link:../../packages/guru-react-icons
       lucide-react:

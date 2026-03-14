@@ -3,12 +3,12 @@ import { IconBase } from '../IconBase';
 import { IconProps } from '../../types';
 
 export const GuruSimple = forwardRef<SVGSVGElement, IconProps>((props, ref) => (
-  <IconBase ref={ref} name="guru-simple" {...props}>
+  <IconBase ref={ref} name="guru-simple" viewBox="0 0 738.000000 738.000000" {...props}>
     <metadata>
 Created by potrace 1.16, written by Peter Selinger 2001-2019
 </metadata>
 <g transform="translate(0.000000,738.000000) scale(0.100000,-0.100000)"
-fill="#000000" stroke="none">
+fill="currentColor" stroke="none">
 <path d="M3967 7118 c-20 -137 -56 -266 -69 -246 -6 10 -8 9 -8 -3 0 -11 -10
 -16 -33 -17 -19 -1 -46 -6 -61 -12 -38 -14 -61 4 -82 66 -22 64 -29 64 -14 0
 11 -49 -3 -91 -27 -82 -7 3 -15 1 -19 -5 -3 -6 -13 -8 -21 -5 -8 3 -29 0 -46

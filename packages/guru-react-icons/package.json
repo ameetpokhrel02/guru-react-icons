@@ -1,6 +1,6 @@
 {
-  "name": "guru-react-icons",
-  "version": "1.0.0",
+  "name": "@amyths/guru-react-icons",
+  "version": "1.0.1",
   "description": "A production-ready React icon library featuring a cartoon guru.",
   "type": "module",
   "main": "./dist/index.js",

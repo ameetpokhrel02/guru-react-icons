@@ -34,9 +34,12 @@ async function buildIcons() {
       const filePath = path.join(ICONS_DIR, file);
       const svgCode = (await fs.readFile(filePath, 'utf-8')).replace(/<!--[\s\S]*?-->/g, '');
       // We'll wrap it in IconBase
-      const pathsMatch = svgCode.match(/<svg[^>]*>([\s\S]*?)<\/svg>/);
-      if (!pathsMatch) continue;
-      const paths = pathsMatch[1].trim();
+      const pathMatch = svgCode.match(/<svg[^>]*>([\s\S]*?)<\/svg>/);
+      const viewBoxMatch = svgCode.match(/viewBox="([^"]+)"/);
+      if (!pathMatch) continue;
+      let paths = pathMatch[1].trim();
+      paths = paths.replace(/#000000/g, 'currentColor');
+      const viewBox = viewBoxMatch ? viewBoxMatch[1] : '0 0 24 24';
 
       const componentCode = `
 import { forwardRef } from 'react';
@@ -44,7 +47,7 @@ import { IconBase } from '../IconBase';
 import { IconProps } from '../../types';
 
 export const ${componentName} = forwardRef<SVGSVGElement, IconProps>((props, ref) => (
-  <IconBase ref={ref} name="${file.replace('.svg', '')}" {...props}>
+  <IconBase ref={ref} name="${file.replace('.svg', '')}" viewBox="${viewBox}" {...props}>
     ${paths}
   </IconBase>
 ));

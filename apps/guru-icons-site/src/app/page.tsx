@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useMemo } from 'react';
-import * as GuruIcons from 'guru-react-icons';
+import * as GuruIcons from '@amyths/guru-react-icons';
 import { Search, Copy, Check } from 'lucide-react';
 
 export default function Home() {
